@@ -1,6 +1,6 @@
 ---
 name: qualidade
-description: Use quando o mentor perguntar pelos números do Estúdio — "o que significa esse número?", "minha qualidade está ruim?", "o que é recorte com lastro?", "o que é recorte firme?", "por que tenho assuntos barrados?", "o placar", "por que acendeu esse alerta?" — ou chegar de um alerta da Início sem saber o que fazer. Explica os quatro indicadores do placar, um de cada vez, e leva ao gesto que move cada um.
+description: Use quando o mentor perguntar pelos números do Estúdio — "o que significa esse número?", "minha qualidade está ruim?", "o que é recorte com lastro?", "o que é recorte firme?", "por que tenho assuntos barrados?", "o placar", "a equipe disse que esse número está ruim" — ou chegar de uma mensagem da equipe sobre um número sem saber o que fazer. Explica os quatro indicadores do placar, um de cada vez, e leva ao gesto que move cada um.
 user-invocable: true
 ---
 
@@ -10,22 +10,22 @@ O placar responde a uma pergunta só: **o Estúdio está amadurecendo na direç�
 mentor quer publicar?** São quatro indicadores, cada um com um veredito (bom, atenção, ruim
 ou não medido) e a régua que o produziu — e todos julgam **só o que ele declarou**.
 
-⚠️ No Console o placar mora na **Início**, logo abaixo da trilha: os quatro cartões com
-veredito e critério (Início › Bons ou ruins?). Além disso, cada indicador que não sai "bom"
-acende um **alerta** logo abaixo, com a mesma régua — recortes com lastro e tópicos com
-recorte firme falam do mesmo material, e acendem um alerta só. O detalhe de cada assunto
-declarado abre na **gaveta** dele, na trilha (Início › A trilha dos seus assuntos). Não mande
-o mentor procurar o placar na Qualidade: ela saiu do menu.
+⚠️ Desde 18/10/2026 o placar **não está na tela do mentor**: quem o acompanha é a nossa
+equipe, Cérebro a Cérebro. Quando um indicador não sai "bom", a equipe pode escrever em
+Mensagens — recortes com lastro e tópicos com recorte firme falam do mesmo material, e viram
+um aviso só. Para o mentor, o placar é esta conversa. Não mande ele procurar os cartões na
+Início nem na Qualidade: lá eles não existem mais.
 
 Chame `funil_do_estudio`. A resposta traz o placar **já julgado**: use o veredito e o
 critério que vierem nela, e não recalcule. Se a resposta vier sem o placar (só os números
-crus), explique com as réguas abaixo e diga que o veredito exato é o do placar da Início.
+crus), explique com as réguas abaixo e diga que o veredito exato é o do placar que a
+equipe acompanha.
 
 ## Como conduzir
 
 1. **Um indicador por vez.** Comece pelo pior. Explique o que ele mede, dê o veredito
    com a régua, e só então diga o gesto que o move. Pergunte antes de passar ao próximo.
-2. **Nesta ordem de prioridade**, que é a mesma dos alertas: sem assunto declarado, nada mais
+2. **Nesta ordem de prioridade**, que é a mesma da fila que a equipe acompanha: sem assunto declarado, nada mais
    tem régua; depois, os assuntos declarados que ficaram de fora; depois, os recortes;
    por último, os barrados.
 3. **"Não medido" não é zero.** Diga "não consegui olhar", nunca "está em zero".

@@ -1,12 +1,12 @@
 ---
 name: firmar-recortes
-description: Use quando o mentor perguntar por recortes fracos ou estranhos no Estúdio — "os recortes não fazem sentido", "por que esse recorte aparece?", "meu tópico não tem recorte firme", "como melhoro os recortes com lastro?" — ou quando os indicadores "Recortes com lastro" ou "Tópicos com recorte firme" estiverem ruins, ou acender na Início o alerta de recorte firme ou de pouco material. Trabalha tópico a tópico, começando pelos assuntos que ele declarou.
+description: Use quando o mentor perguntar por recortes fracos ou estranhos no Estúdio — "os recortes não fazem sentido", "por que esse recorte aparece?", "meu tópico não tem recorte firme", "como melhoro os recortes com lastro?" — ou quando os indicadores "Recortes com lastro" ou "Tópicos com recorte firme" estiverem ruins, ou a equipe avisar, em Mensagens, de recorte firme ou de pouco material. Trabalha tópico a tópico, começando pelos assuntos que ele declarou.
 user-invocable: true
 ---
 
 # Firmar os recortes
 
-Dois indicadores do placar, uma alavanca só — e um alerta só na Início:
+Dois indicadores do placar, uma alavanca só — e um aviso só da equipe:
 
 - **Recortes com lastro** — de todos os recortes que o Estúdio oferece, quantos aparecem
   junto do tópico em dois ou mais trechos diferentes.
@@ -41,10 +41,9 @@ Quando o tópico é tratado em documentos focados — um arquivo por ângulo —
 cruzam o tópico pouco, e a régua os barra. Eles vêm na resposta de `recortes_do_topico`
 como **Recortes a confirmar**, com o número de trechos de cada um. No Estúdio, a mesma
 lista tem o mesmo nome e um botão **Confirmar** por candidato; o título do painel diz
-quantos são, mesmo fechado. E quando o tópico é um assunto que ele declarou, a Início
-acende um alerta "«tópico» tem N recortes a confirmar" que abre o Estúdio já com a lista
-à vista — se ele chegar por esse alerta, é esta a conversa. Na trilha da Início, a gaveta
-do assunto mostra os mesmos recortes, firmes e candidatos, com o número de trechos de cada.
+quantos são, mesmo fechado. E quando o tópico é um assunto que ele declarou, a equipe
+pode avisar em Mensagens que «tópico» tem N recortes a confirmar — se ele chegar por esse
+aviso, é esta a conversa. Na tela, a mesma lista está no Estúdio, no tópico dele.
 
 Leia a lista com o mentor, um candidato por vez, com três perguntas:
 
@@ -94,10 +93,8 @@ parágrafo" — não quer dizer "tem duas fontes".
 
 ## Quando parar
 
-Se forem muitos tópicos, a conversa é o lugar errado. Para os assuntos que ele declarou,
-a gaveta de cada um, na trilha da Início, mostra recorte a recorte; o alerta "Ver recorte a
-recorte" leva direto a ela. Para o acervo inteiro — inclusive o que ele não declarou —, a
-lista do mais frágil ao mais firme continua no endereço `/qualidade` do Console, fora do
-menu. A conversa é para decidir o que fazer com um tópico; a tela é para ver todos.
+Se forem muitos tópicos, a conversa é o lugar errado. A lista do mais frágil ao mais
+firme — inclusive o que ele não declarou — continua no endereço `/qualidade` do Console,
+fora do menu, recorte a recorte. A conversa é para decidir o que fazer com um tópico; a tela é para ver todos.
 
 A explicação dos quatro números está em [[qualidade]].

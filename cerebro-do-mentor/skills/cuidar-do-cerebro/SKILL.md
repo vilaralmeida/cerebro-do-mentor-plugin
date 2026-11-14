@@ -90,7 +90,7 @@ está em [[publicar-meus-assuntos]]):
    sentido sem isso.
 3. Para um alvo que não chega: `o_que_falta_para` — com o que ele já se cruza, de que
    documentos veio cada vizinho, e que tipo de fonte tende a fechar a lacuna.
-4. Só então o gesto: carregar material, declarar um tema, ou mexer na régua.
+4. Só então o gesto: carregar material ou declarar um tema. A régua não é gesto dele: quem a ajusta é a nossa equipe.
 
 Se o mentor quiser **organizar**, o caminho é sempre o mesmo:
 `diagnosticar_nota` → `triar_fila` → `propor_lote` → confirmar → `reunir`.
@@ -145,23 +145,25 @@ a outra. `funil_do_estudio` separa as duas primeiras:
 ## Os quatro números do Estúdio
 
 O placar tem quatro indicadores, e cada um tem a sua skill. `funil_do_estudio` traz os quatro
-já julgados — use o veredito que vier, não recalcule. No Console os quatro ficam na Início,
-logo abaixo da trilha (Início › Bons ou ruins?), e o que não sai "bom" também acende um alerta
-(a tabela seguinte).
+já julgados — use o veredito que vier, não recalcule. No Console, quem acompanha os quatro
+é a nossa equipe: desde 18/10/2026 o placar, a trilha dos assuntos e os alertas saíram da
+Início do mentor. Ele não vê os cartões na tela — é por aqui, na conversa, que ele os lê. E
+o que não sai "bom" a equipe aponta em Mensagens (a tabela seguinte).
 
 | Indicador | O que move | Skill |
 |---|---|---|
 | Qualquer um — "o que significa?" | explicar antes de agir | [[qualidade]] |
 | Assuntos que você declarou | declarar, e material dele por assunto | [[publicar-meus-assuntos]] |
 | Recortes com lastro · Tópicos com recorte firme | material dele por tópico, juntar grafias | [[firmar-recortes]] |
-| Rendem peça e não chegam à tela | declarar, ou a régua em Configuração › As réguas do Estúdio — **nunca** material | [[destravar-a-regua]] |
+| Rendem peça e não chegam à tela | declarar; a régua é ajustada pela nossa equipe — **nunca** material | [[destravar-a-regua]] |
 
-## Os alertas da Início
+## Quando a equipe aponta um número
 
-A Início abre com a trilha dos assuntos dele e, logo abaixo, os **alertas acesos** — cada
-um com um gesto só. Quando o mentor chegar dizendo "apareceu um alerta", é por aqui:
+A equipe acompanha a mesma fila de gestos que acendia na Início, Cérebro a Cérebro. Quando
+um item pede um gesto do mentor, ela escreve em Mensagens — leia com `mensagens_da_equipe`.
+Quando o mentor chegar dizendo "a equipe falou de…", é por aqui:
 
-| Alerta na Início | O gesto | Skill |
+| O que a equipe aponta | O gesto | Skill |
 |---|---|---|
 | «X» ainda não virou tópico | o que falta, por assunto | [[publicar-meus-assuntos]] |
 | «X» tem N recortes a confirmar | confirmar um a um, com o critério | [[firmar-recortes]] |
@@ -172,15 +174,14 @@ um com um gesto só. Quando o mentor chegar dizendo "apareceu um alerta", é por
 | «X» rende peça e não chega ao Estúdio · N dos seus assuntos rendem e não chegam | a régua — **nunca** material | [[destravar-a-regua]] |
 | A carga dos últimos 30 dias: N% do que trouxe virou pauta | ver o que rendeu antes de repetir o formato — **nunca** "carregue mais" | [[medir-a-carga]] |
 
-⚠️ Alerta **apagado** não é "tudo certo" quando a Início diz que alguma leitura não
-respondeu — repita isso ao mentor em vez de tranquilizá-lo.
+⚠️ Leitura que não respondeu não é "tudo certo": se `funil_do_estudio` disser que algo
+não foi lido, repita isso ao mentor em vez de tranquilizá-lo.
 
 ## ⚠️ A regra que não se dobra
 
-**Você nunca age sem perguntar.** Dezenove ferramentas exigem `confirmado=True` e recusam
-sem ele; outras sete escrevem sem esse parâmetro (`enviar_ao_acervo`, `trazer_fonte`,
-`responder_recomendacao`, `pedir_refino`, `pedir_releitura`, `contestar_lixo`,
-`responder_mensagem`) — **para
+**Você nunca age sem perguntar.** Vinte ferramentas exigem `confirmado=True` e recusam
+sem ele; outras seis escrevem sem esse parâmetro (`enviar_ao_acervo`, `trazer_fonte`,
+`pedir_refino`, `pedir_releitura`, `contestar_lixo`, `responder_mensagem`) — **para
 essas a regra é a mesma**, só não há trava para lembrá-lo.
 
 E confirmação é **item a item**. Se o mentor aprovou dez nomes, faça um, diga o que
@@ -190,9 +191,9 @@ separados.
 ## Depois do gesto: onde conferir
 
 Todo gesto termina dizendo **onde o mentor vê o efeito**. Todo dia às 05h10 o Cérebro tira
-uma foto de cada assunto que ele declarou, e a linha do assunto em **Início › A trilha dos
-seus assuntos** mostra o que mudou desde ela: "hoje: rende peça → virou tópico", ou
-"hoje: 1 → 2 recortes firmes". `funil_do_estudio` traz o mesmo "hoje:" na conversa.
+uma foto de cada assunto que ele declarou, e `funil_do_estudio` mostra o que mudou desde
+ela: "hoje: rende peça → virou tópico", ou "hoje: 1 → 2 recortes firmes". A trilha saiu da
+Início do mentor; é na conversa que ele confere o "hoje:" de cada assunto.
 
 - Gesto que vale **agora** (ver a tabela abaixo) e mexe num assunto declarado: diga qual
   linha deve mudar e confira com `funil_do_estudio` antes de dizer que mudou.
@@ -243,8 +244,9 @@ nº 2.454/2026`), não é nenhum dos dois: é fusão no acervo, e o lugar disso 
 
 A conversa com a nossa equipe vai nos dois sentidos, e sempre com o porquê dele:
 
-- **O que chega dela:** `recomendacoes` (conselhos, que ele aceita ou recusa com
-  `responder_recomendacao`), `lixo_marcado` (termos descartados em toda carga) e
+- **O que chega dela:** `recomendacoes` (sugestões, que ele aprova ou recusa com
+  `responder_recomendacao` — ⚠️ desde o #1825 **aprovar faz o gesto** em nome dele: chame
+  primeiro sem `confirmado`, mostre a prévia, e só confirme depois do sim), `lixo_marcado` (termos descartados em toda carga) e
   `mensagens_da_equipe` — texto livre da equipe (dica de leitura, orientação, comunicado).
   Mensagem não pede gesto: leia para ele, inteira, e se ela sugerir algo, pergunte o que
   ele quer fazer. Ler pelo chat não marca como lida — isso é abrir no Console. Para
@@ -277,8 +279,8 @@ que a equipe recebe.
 |---|---|
 | **Lê, de graça** | `o_que_mudou`, `roteiro`, `diagnosticar_nota`, `triar_fila`, `propor_lote`, `custo_de_podar`, `recomendacoes`, `assuntos_por_prontidao`, `saude_do_rotulo`, `rendimento_da_carga`, `o_que_falta_para`, `historico_de_prontidao`, `origem_da_peca`, `temas_declarados`, `temas_de_interesse`, `recortes_do_topico`, `funil_do_estudio`, `idioma_da_carga`, `lixo_marcado`, `meus_pedidos`, `mensagens_da_equipe`, `perguntas_da_voz`, `kit_de_preparacao`, `localizar_trechos`, `revogados`, `pendentes_no_acervo` |
 | **Lê, e consome crédito do mentor** | `consultar_cerebro`, `plateia_da_peca` |
-| **Escreve, com trava de confirmação** | `reunir`, `aceitar_agrupamento`, `renomear_tema`, `remover_declaracao`, `podar_rotulo`, `criar_rotulo`, `ocultar_termos`, `dispensar_da_fila`, `criar_tema_de_interesse`, `ajustar_recorte`, `marcar_assunto_alvo`, `virar_conversa_em_peca`, `desfazer_agrupamento`, `tirar_ancora`, `definir_area`, `definir_voz`, `revogar`, `desfazer_revogacao`, `aprovar_no_acervo` |
-| **Escreve, sem trava — pergunte igual** | `enviar_ao_acervo`, `trazer_fonte`, `responder_recomendacao`, `pedir_refino`, `pedir_releitura`, `contestar_lixo`, `responder_mensagem` |
+| **Escreve, com trava de confirmação** | `reunir`, `aceitar_agrupamento`, `renomear_tema`, `remover_declaracao`, `podar_rotulo`, `criar_rotulo`, `ocultar_termos`, `dispensar_da_fila`, `criar_tema_de_interesse`, `ajustar_recorte`, `marcar_assunto_alvo`, `virar_conversa_em_peca`, `desfazer_agrupamento`, `tirar_ancora`, `definir_area`, `definir_voz`, `revogar`, `desfazer_revogacao`, `aprovar_no_acervo`, `responder_recomendacao` |
+| **Escreve, sem trava — pergunte igual** | `enviar_ao_acervo`, `trazer_fonte`, `pedir_refino`, `pedir_releitura`, `contestar_lixo`, `responder_mensagem` |
 
 As vinte e seis de graça não têm por que ser economizadas: **leia antes de propor, sempre**.
 

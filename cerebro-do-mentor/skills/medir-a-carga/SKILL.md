@@ -1,6 +1,6 @@
 ---
 name: medir-a-carga
-description: Use quando o mentor perguntar se uma carga valeu a pena — "subi documentos e nada mudou", "o que rendeu o que eu carreguei?", "vale carregar mais disso?", "que tipo de fonte funciona melhor?" — ou quando a Início acender o alerta "A carga dos últimos 30 dias: N% do que trouxe virou pauta". Mede o que a carga sustenta hoje e ajuda a decidir o FORMATO da próxima; nunca manda carregar mais do mesmo.
+description: Use quando o mentor perguntar se uma carga valeu a pena — "subi documentos e nada mudou", "o que rendeu o que eu carreguei?", "vale carregar mais disso?", "que tipo de fonte funciona melhor?" — ou quando a equipe avisar que "A carga dos últimos 30 dias: N% do que trouxe virou pauta". Mede o que a carga sustenta hoje e ajuda a decidir o FORMATO da próxima; nunca manda carregar mais do mesmo.
 user-invocable: true
 ---
 
@@ -12,10 +12,10 @@ diferença sozinho: ele carrega, olha o Estúdio, e não sabe o que comprou.
 
 ## O caminho
 
-1. `rendimento_da_carga` com `desde` — os últimos 30 dias, a mesma janela do alerta da
-   Início — ou com o id de um documento só. Leitura pura, não custa crédito.
+1. `rendimento_da_carga` com `desde` — os últimos 30 dias, a mesma janela do aviso que a
+   equipe acompanha — ou com o id de um documento só. Leitura pura, não custa crédito.
 2. O número de capa é o **sinal/ruído**: dos nomes que a carga trouxe, quantos viraram
-   pauta. Abaixo de **20%** é sinal baixo — a mesma régua que acende o alerta da Início.
+   pauta. Abaixo de **20%** é sinal baixo — a mesma régua que a equipe usa para avisar.
 3. Separe os quatro desfechos, porque pedem conversas diferentes:
 
 | Desfecho | O que quer dizer |

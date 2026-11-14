@@ -1,6 +1,6 @@
 ---
 name: publicar-meus-assuntos
-description: Use quando o mentor quiser publicar sobre um assunto e o Estúdio não oferecer — "quero publicar sobre X", "meu tema não aparece", "por que X não virou tópico?", "o que falta para eu publicar sobre isso?" — ou quando ainda não declarou sobre o que quer publicar. Move a trilha dos assuntos declarados, no topo da Início do Console, assunto por assunto.
+description: Use quando o mentor quiser publicar sobre um assunto e o Estúdio não oferecer — "quero publicar sobre X", "meu tema não aparece", "por que X não virou tópico?", "o que falta para eu publicar sobre isso?" — ou quando ainda não declarou sobre o que quer publicar. Move a trilha dos assuntos declarados, assunto por assunto.
 user-invocable: true
 ---
 
@@ -32,11 +32,10 @@ material suficiente continua fora.
 ## 2. Onde cada assunto parou
 
 A resposta do funil diz a etapa de cada assunto declarado, de 1 a 5 — a mesma trilha que
-o mentor vê no topo da Início do Console (Início › A trilha dos seus assuntos). Depois de
-um gesto, é lá que ele confere onde o assunto está agora. Na linha de cada assunto há uma
-gaveta com o detalhe: recorte a recorte, se ele já está no Estúdio; a distância até o piso,
-se falta vizinho. É o mesmo número que o funil te devolve — mande-o abrir ali. Trate **um por vez**, e cada etapa
-pede um gesto diferente:
+a nossa equipe acompanha no Console. O mentor não a vê na tela: depois de um gesto, é aqui,
+na conversa, que ele confere onde o assunto está agora (`o_que_falta_para` de novo). Para um
+assunto que já está no Estúdio, o detalhe recorte a recorte está no próprio Estúdio, no
+tópico dele. Trate **um por vez**, e cada etapa pede um gesto diferente:
 
 | Etapa | O que quer dizer | O gesto |
 |---|---|---|
