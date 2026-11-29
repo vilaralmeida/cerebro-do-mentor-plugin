@@ -27,9 +27,9 @@ certa não é "como zero isso?", é **"algum destes é assunto que você queria 
 
 | Motivo | Como saber | O gesto |
 |---|---|---|
-| **Ele mesmo ocultou** | Aparece na lista de ocultados da resposta | Declarar como assunto (`marcar_assunto_alvo`) fixa o assunto e passa por cima da lista. Ou tirá-lo da lista no Console, em Ontologia. |
+| **Ele mesmo ocultou** | Aparece na lista de ocultados da resposta | Declarar como assunto (`marcar_assunto_alvo`) fixa o assunto e passa por cima da lista. Ou tirá-lo da lista no Console, em Assuntos. |
 | **Um piso** (vizinhos, documentos, frequência) | Os demais — a leitura não diz qual | Declarar como assunto (`marcar_assunto_alvo`) passa pelos pisos de vizinhos e de documentos. Não passa pelo piso de frequência: esse — e o de vizinhos — são ajustados pela **nossa equipe**, que vê ao lado de cada régua o que cada valor produz no acervo dele, medido todo dia às 05h10. Desde 18/10/2026 as réguas não estão mais na tela dele. Diga isso, e que baixar a régua aumenta o número e traz coincidência junto. |
-| **Um tema de interesse dele que não vira tópico** | `temas_de_interesse` diz qual tema ainda não é âncora; a equipe pode avisar que "O tema «X» ainda não vira tópico" | Tema nasce **fora** do Estúdio: o que ele reuniu ali não vira pauta até ser marcado. `criar_tema_de_interesse` com o mesmo nome e `ancora=True` marca — ou ele marca na tela, em Ontologia › **Rótulos**. Vale na hora, sem recarga. |
+| **Um tema de interesse dele que não vira tópico** | `temas_de_interesse` diz qual tema ainda não é âncora; a equipe pode avisar que "O tema «X» ainda não vira tópico" | Tema nasce **fora** do Estúdio: o que ele reuniu ali não vira pauta até ser marcado. `criar_tema_de_interesse` com o mesmo nome e `ancora=True` marca — ou ele marca na tela, em Assuntos › **Seus assuntos**, nos temas de interesse. Vale na hora, sem recarga. |
 
 ⚠️ `marcar_assunto_alvo` **substitui a lista inteira** de assuntos declarados. Para somar
 um assunto, mande a lista atual mais o novo — mostre a prévia e confirme antes. Detalhes em
@@ -48,7 +48,7 @@ funcionou.
   comparável no dia em que a régua muda.
 
 Afrouxar piso não está ao alcance dele, nem aqui nem no Console: é da equipe. Tirar termo
-da lista de ocultos só existe no Console, em Ontologia. Não tente contornar com outra
+da lista de ocultos só existe no Console, em Assuntos. Não tente contornar com outra
 ferramenta — `ocultar_termos` só **acrescenta** à lista.
 
 ## O que dizer quando ele perguntar "por que está barrado?"

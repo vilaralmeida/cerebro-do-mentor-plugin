@@ -30,11 +30,12 @@ O caminho é sempre este, e **cada degrau é um lugar de parar**:
 4. `propor_lote` com o que ele aprovou — mostre a consequência antes de qualquer escrita.
 5. `reunir`, **um nome por vez**, só com `confirmado=True` depois do sim.
 
-⚠️ **Se a seleção passar de uma dúzia, pare e mande para a tela.** Ontologia › Sugestões
-(filtro Espalhados) mostra um nome por vez, com a prévia e um desfazer a cada um: um clique
-por nome, em vez de um turno de conversa. Duzentos nomes são duzentos turnos, e a conversa é
-o lugar errado para isso. ⚠️ Não prometa lote: a tela também decide um nome por vez, de
-propósito (nunca fusão em lote, #1484).
+⚠️ **Se a seleção passar de uma dúzia, pare.** Duzentos nomes são duzentos turnos, e a
+conversa é o lugar errado para isso. Diga ao mentor que a triagem dos nomes espalhados é
+da nossa equipe: ela confere e manda o que depende dele em Assuntos › Precisa do seu sim,
+cada proposta com o que muda antes do sim. ⚠️ Não prometa lote de fusão: só os pares que
+mudam apenas na escrita (acento, maiúscula, plural) chegam juntos; o resto é um por vez,
+de propósito (#1484).
 
 Os critérios de aceitar ou rejeitar cada nome vêm na descrição de `triar_fila`; os três
 tempos e os limites entre gestos estão em [[cuidar-do-cerebro]].

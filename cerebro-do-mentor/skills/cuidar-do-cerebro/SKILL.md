@@ -24,9 +24,9 @@ ferramentas:
 | **Hoje · No acervo · Na próxima carga** | já vale, aplicado | onde o conceito vale (os três tempos) |
 
 O nome da ferramenta (`aceitar_agrupamento`, `lixo_marcado`) é para você; para ele, é
-"juntar como um conceito", "os descartados". Na tela, cada conceito tem uma ficha
-(Ontologia › Conceitos) com onde ele vale e o histórico — mande para lá quando ele quiser
-ver tudo de um conceito.
+"juntar como um conceito", "os descartados". Na tela, a lista de conceitos passou à
+nossa equipe (28/11/2026): o mentor vê o que entra no Estúdio em Assuntos › Seus assuntos,
+e o que a equipe propõe em Assuntos › Precisa do seu sim, com o que muda antes do sim.
 
 Cada ferramenta traz na própria descrição os avisos que valem para ela — leia-os e
 obedeça. Este documento existe só para o que **nenhuma ferramenta consegue dizer
@@ -368,10 +368,10 @@ Diga o porquê como característica, não como desculpa: o Cérebro escreve a pa
 Os gestos que escrevem são **um por chamada**, de propósito. Se o mentor tiver duzentos
 nomes para reunir, duzentos nomes são duzentos turnos — e aí a conversa é o lugar errado.
 
-Diga isso sem rodeio e aponte o Console: **Ontologia › Sugestões** (filtro Espalhados)
-mostra um nome por vez, com a prévia do que muda e um desfazer a cada um — um clique por
-nome, com o mesmo registro. A conversa é para decidir *o quê*; a tela é para fazer
-*muito*. ⚠️ Não prometa lote: lá também é um nome por vez, de propósito.
+Diga isso sem rodeio: organizar muitos nomes é trabalho da nossa equipe, que confere e
+manda o que depende dele em **Assuntos › Precisa do seu sim** — cada proposta com o que muda
+e um desfazer. A conversa é para decidir *o quê*; a equipe faz o *muito*. ⚠️ Não prometa
+lote de fusão: só os pares que mudam apenas na escrita chegam juntos (#1484).
 
 ## Se a primeira escrita der 403
 
